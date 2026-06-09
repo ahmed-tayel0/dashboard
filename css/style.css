@@ -1320,7 +1320,7 @@ td {
 #table-sec {
   height: auto;
   max-height: none;
-  overflow: visible;
+  overflow: auto;
 }
 
 .card-table {
